@@ -1,0 +1,51 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 654,
+      "minecraft:walk_one_cm": 12766,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 2,
+      "minecraft:walk_under_water_one_cm": 4466,
+      "minecraft:damage_taken": 720,
+      "minecraft:damage_dealt": 301,
+      "minecraft:play_time": 6975,
+      "minecraft:jump": 80,
+      "minecraft:time_since_death": 625,
+      "minecraft:interact_with_furnace": 1,
+      "minecraft:sprint_one_cm": 12253,
+      "minecraft:open_chest": 2,
+      "minecraft:fall_one_cm": 2961,
+      "minecraft:swim_one_cm": 796,
+      "minecraft:total_world_time": 6975,
+      "minecraft:fly_one_cm": 13846,
+      "minecraft:walk_on_water_one_cm": 1630,
+      "minecraft:crouch_one_cm": 441,
+      "minecraft:sneak_time": 145,
+      "minecraft:deaths": 3
+    },
+    "minecraft:mined": {
+      "minecraft:grass_block": 1,
+      "minecraft:white_carpet": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 22,
+      "minecraft:sand": 13,
+      "minecraft:white_carpet": 1,
+      "minecraft:oak_door": 1,
+      "minecraft:sandstone": 2,
+      "minecraft:torch": 1
+    },
+    "minecraft:killed_by": {
+      "minecraft:skeleton": 1,
+      "minecraft:creeper": 2
+    },
+    "minecraft:killed": {
+      "minecraft:zombie": 1
+    },
+    "minecraft:used": {
+      "minecraft:wooden_sword": 2,
+      "minecraft:sandstone": 2
+    }
+  },
+  "DataVersion": 5023
+}
